@@ -4075,8 +4075,8 @@ final class ServerRuntime implements RuntimeDriver, RuntimeFailureSource, Runtim
         return new GatewayControlTelemetry(
             ticksPerSecond: $performance?->currentTps,
             millisecondsPerTick: $performance?->currentMspt,
-            memoryUsedBytes: $memory?->allocatedBytes ?? $performance?->memoryBytes,
-            memoryLimitBytes: $memory?->limitBytes ?? $performance?->configuredMemoryLimitBytes,
+            memoryUsedBytes: $memory->allocatedBytes ?? $performance?->memoryBytes,
+            memoryLimitBytes: $memory->limitBytes ?? $performance?->configuredMemoryLimitBytes,
             memoryPressure: strtolower(($this->memoryManager?->pressure() ?? MemoryPressure::NORMAL)->name),
             chunkQueueDepth: $chunkQueueDepth,
             pendingLogins: min(1_000_000_000, count($this->unclassifiedSessions)),

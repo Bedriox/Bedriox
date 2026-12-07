@@ -70,8 +70,7 @@ final class GatewayControlSession
         int $maximumPlayers,
         bool &$draining,
         ?Closure $telemetryProvider = null,
-    ): array
-    {
+    ): array {
         if ($this->closed) {
             throw new RuntimeException('Gateway control session is closed.');
         }
@@ -191,8 +190,7 @@ final class GatewayControlSession
         int $maximumPlayers,
         bool &$draining,
         ?Closure $telemetryProvider,
-    ): array
-    {
+    ): array {
         if ($frame->type === ControlMessageType::HealthRequest) {
             $telemetry = $telemetryProvider?->__invoke();
             if ($telemetry !== null && !$telemetry instanceof GatewayControlTelemetry) {

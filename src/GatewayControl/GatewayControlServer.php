@@ -58,8 +58,7 @@ final class GatewayControlServer
         int $onlinePlayers,
         int $maximumPlayers,
         ?Closure $telemetryProvider = null,
-    ): array
-    {
+    ): array {
         if (isset($this->sessions[$endpoint]) || count($this->sessions) >= $this->config->maximumSessions) {
             throw new InvalidArgumentException('Gateway control session capacity is exhausted.');
         }
@@ -102,8 +101,7 @@ final class GatewayControlServer
         int $onlinePlayers,
         int $maximumPlayers,
         ?Closure $telemetryProvider = null,
-    ): array
-    {
+    ): array {
         $session = $this->sessions[$endpoint] ?? null;
         if ($session === null) {
             throw new InvalidArgumentException('Gateway control session is not open.');

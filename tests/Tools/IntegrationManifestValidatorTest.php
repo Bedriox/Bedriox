@@ -173,7 +173,7 @@ final class IntegrationManifestValidatorTest extends TestCase
             'status' => 'alpha',
             'server' => '0.1.0-alpha.1',
             'php' => '^8.4',
-            'bedrock' => ['clientVersions' => ['1.26.60', '1.26.61'], 'networkProtocols' => [2225]],
+            'bedrock' => ['clientVersions' => ['1.26.60', '1.26.61', '1.26.65', '1.26.66'], 'networkProtocols' => [2225]],
             'components' => [
                 'protocol' => ['package' => 'bedriox/protocol', 'version' => '0.1.0-alpha.1', 'commit' => self::PROTOCOL_COMMIT],
                 'nethernet' => ['package' => 'bedriox/nethernet', 'version' => '0.1.0-alpha.1', 'commit' => self::NETHERNET_COMMIT],

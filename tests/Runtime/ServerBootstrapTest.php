@@ -93,7 +93,7 @@ final class ServerBootstrapTest extends TestCase
             self::assertSame('MCPE', $fields[0] ?? null);
             self::assertSame('Bootstrap Test', $fields[1] ?? null);
             self::assertSame('2225', $fields[2] ?? null);
-            self::assertSame('1.26.60', $fields[3] ?? null);
+            self::assertSame('1.26.66', $fields[3] ?? null);
             self::assertSame('0', $fields[4] ?? null);
             self::assertSame('2', $fields[5] ?? null);
             self::assertMatchesRegularExpression('/^[1-9][0-9]*$/', $fields[6] ?? '');

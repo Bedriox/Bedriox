@@ -46,12 +46,12 @@ $approvedProduction = [
     ],
     'bedriox/protocol' => [
         'version' => '0.1.0-alpha.1',
-        'reference' => 'c05a5e56be6cd3add229ac61eb20ffb40a0a7396',
+        'reference' => 'f3154113d5658f38b54047f77cfdedabc230fb93',
         'license' => 'GPL-3.0-only',
     ],
     'bedriox/data' => [
         'version' => '0.1.0-alpha.1',
-        'reference' => '1915491f039bae73c9c738d30fbbd0c5d32de159',
+        'reference' => 'a41657813fef27513fcc8afc76b493dc467f716f',
         'license' => 'GPL-3.0-only',
     ],
     'bedriox/nethernet' => [

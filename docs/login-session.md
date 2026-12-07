@@ -1,6 +1,6 @@
 # Protocol 2225 login sessions
 
-The `Bedriox\Server\Login` layer owns server-side, pre-spawn login policy for protocol 2225. Minecraft Bedrock 1.26.60 is the pinned wire authority and 1.26.61 is a qualified same-protocol client. Wire decoding remains in Protocol and reliable delivery remains in NetherNet.
+The `Bedriox\Server\Login` layer owns server-side, pre-spawn login policy for protocol 2225. Minecraft Bedrock 1.26.66 is the pinned wire authority; 1.26.60, 1.26.61, and 1.26.65 are qualified same-protocol clients. Wire decoding remains in Protocol and reliable delivery remains in NetherNet.
 
 The state order is fixed: network-settings request, login, client handshake, resource-pack information response, resource-pack stack response, and login ready. Both version-bearing packets must declare protocol 2225; every other value fails closed. Each connection captures the current immutable resource-pack catalog after authentication. Pack metadata and bounded 256 KiB chunks are served only for configured UUID/version pairs requested in the proper login phase. Refusal, unknown identities, out-of-range indexes, invalid hashes, and idle transfers fail closed; a duplicate request for an already queued or delivered chunk is an idempotent no-op so a legitimate transport retry cannot disconnect the player.
 

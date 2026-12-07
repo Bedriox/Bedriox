@@ -1,12 +1,14 @@
 {
     "schema": 2,
     "status": "beta",
-    "server": "2.0.0-beta.2",
+    "server": "2.0.0-beta.3",
     "php": "^8.4",
     "bedrock": {
         "clientVersions": [
             "1.26.60",
-            "1.26.61"
+            "1.26.61",
+            "1.26.65",
+            "1.26.66"
         ],
         "networkProtocols": [
             2225
@@ -21,12 +23,12 @@
         "protocol": {
             "package": "bedriox/protocol",
             "version": "0.1.0-alpha.1",
-            "commit": "c05a5e56be6cd3add229ac61eb20ffb40a0a7396"
+            "commit": "f3154113d5658f38b54047f77cfdedabc230fb93"
         },
         "data": {
             "package": "bedriox/data",
             "version": "0.1.0-alpha.1",
-            "commit": "1915491f039bae73c9c738d30fbbd0c5d32de159"
+            "commit": "a41657813fef27513fcc8afc76b493dc467f716f"
         }
     },
     "runtime": {

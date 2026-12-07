@@ -588,6 +588,7 @@ final class VanillaItems
     public const string DIRT = 'minecraft:dirt';
     public const string DIRT_WITH_ROOTS = 'minecraft:dirt_with_roots';
     public const string DISC_FRAGMENT_5 = 'minecraft:disc_fragment_5';
+    public const string DISC_PRESS = 'minecraft:disc_press';
     public const string DISPENSER = 'minecraft:dispenser';
     public const string DOLPHIN_SPAWN_EGG = 'minecraft:dolphin_spawn_egg';
     public const string DONKEY_SPAWN_EGG = 'minecraft:donkey_spawn_egg';
@@ -810,6 +811,7 @@ final class VanillaItems
     public const string FRIEND_POTTERY_SHERD = 'minecraft:friend_pottery_sherd';
     public const string FROG_SPAWN = 'minecraft:frog_spawn';
     public const string FROG_SPAWN_EGG = 'minecraft:frog_spawn_egg';
+    public const string FROSTBITE_SPAWN_EGG = 'minecraft:frostbite_spawn_egg';
     public const string FROSTED_ICE = 'minecraft:frosted_ice';
     public const string FURNACE = 'minecraft:furnace';
     public const string GHAST_SPAWN_EGG = 'minecraft:ghast_spawn_egg';
@@ -968,6 +970,8 @@ final class VanillaItems
     public const string HUSK_SPAWN_EGG = 'minecraft:husk_spawn_egg';
     public const string ICE = 'minecraft:ice';
     public const string ICE_BOMB = 'minecraft:ice_bomb';
+    public const string ICE_CRYSTAL = 'minecraft:ice_crystal';
+    public const string ICICLE = 'minecraft:icicle';
     public const string INFESTED_CHISELED_STONE_BRICKS = 'minecraft:infested_chiseled_stone_bricks';
     public const string INFESTED_COBBLESTONE = 'minecraft:infested_cobblestone';
     public const string INFESTED_CRACKED_STONE_BRICKS = 'minecraft:infested_cracked_stone_bricks';

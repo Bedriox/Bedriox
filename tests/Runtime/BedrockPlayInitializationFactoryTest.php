@@ -176,7 +176,7 @@ final class BedrockPlayInitializationFactoryTest extends TestCase
         $packets = self::packets($factory->create($this->login(), UnsignedLong::fromInt(7)));
 
         self::assertInstanceOf(CraftingDataPacket::class, $packets[22]);
-        self::assertCount(4_497, $packets[22]->recipes);
+        self::assertCount(4_499, $packets[22]->recipes);
         self::assertNotEmpty(array_filter(
             $packets[22]->recipes,
             static fn(CraftingRecipe $recipe): bool => $recipe->networkId()
@@ -277,10 +277,10 @@ final class BedrockPlayInitializationFactoryTest extends TestCase
         self::assertInstanceOf(StartGamePacket::class, $packets[2]);
         self::assertSame(76_836, strlen($packets[2]->encode()));
         self::assertTrue($packets[2]->blockNetworkIdsAreHashes);
-        self::assertSame('383de65a1692308c87328f497d05dc76cf8628e90bb88f8a8388daf3f8be068c', hash('sha256', $packets[2]->encode()));
+        self::assertSame('aa53bbcd4cfe0d8f4a64e2b44649fadf866bbe9315f50ad7d9f350f1b000e0bb', hash('sha256', $packets[2]->encode()));
         self::assertInstanceOf(ItemRegistryPacket::class, $packets[3]);
-        self::assertSame(166_607, strlen($packets[3]->encode()));
-        self::assertSame('0cbe4e9e93a3003e8f8cf4f322ed36a18a373b2000fbaac8c164c5320ba2e7af', hash('sha256', $packets[3]->encode()));
+        self::assertSame(166_811, strlen($packets[3]->encode()));
+        self::assertSame('13b3ba4b0e0957cb0670e22a154da15100abae9decb0b390dbb2cd840081593b', hash('sha256', $packets[3]->encode()));
         self::assertInstanceOf(ChunkRadiusUpdatedPacket::class, $packets[4]);
         self::assertSame(1, $packets[4]->radius);
         self::assertInstanceOf(BiomeDefinitionListPacket::class, $packets[5]);
@@ -315,14 +315,14 @@ final class BedrockPlayInitializationFactoryTest extends TestCase
         self::assertInstanceOf(TrimDataPacket::class, $packets[21]);
         self::assertInstanceOf(CraftingDataPacket::class, $packets[22]);
         self::assertTrue($packets[22]->cleanRecipes);
-        self::assertCount(4_496, $packets[22]->recipes);
-        self::assertCount(4_496, array_unique(array_map(
+        self::assertCount(4_498, $packets[22]->recipes);
+        self::assertCount(4_498, array_unique(array_map(
             static fn(CraftingRecipe $recipe): int => $recipe->networkId(),
             $packets[22]->recipes,
         )));
         $decodedCrafting = CraftingDataPacket::decode($packets[22]->encode());
         self::assertTrue($decodedCrafting->cleanRecipes);
-        self::assertCount(4_496, $decodedCrafting->recipes);
+        self::assertCount(4_498, $decodedCrafting->recipes);
         self::assertNotEmpty($decodedCrafting->potionMixData);
         self::assertNotEmpty($decodedCrafting->containerMixData);
         self::assertInstanceOf(SetActorDataPacket::class, $packets[23]);

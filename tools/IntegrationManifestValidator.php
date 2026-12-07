@@ -23,7 +23,7 @@ namespace Bedriox\Tools;
 final class IntegrationManifestValidator
 {
     /** @var list<string> */
-    private const array QUALIFIED_CLIENT_VERSIONS = ['1.26.60', '1.26.61'];
+    private const array QUALIFIED_CLIENT_VERSIONS = ['1.26.60', '1.26.61', '1.26.65', '1.26.66'];
 
     /** @var list<int> */
     private const array QUALIFIED_NETWORK_PROTOCOLS = [2225];

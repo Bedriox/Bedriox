@@ -427,6 +427,7 @@ final class VanillaBlocks
     public const string DIORITE_WALL = 'minecraft:diorite_wall';
     public const string DIRT = 'minecraft:dirt';
     public const string DIRT_WITH_ROOTS = 'minecraft:dirt_with_roots';
+    public const string DISC_PRESS = 'minecraft:disc_press';
     public const string DISPENSER = 'minecraft:dispenser';
     public const string DOUBLE_CUT_COPPER_SLAB = 'minecraft:double_cut_copper_slab';
     public const string DRAGON_EGG = 'minecraft:dragon_egg';
@@ -704,6 +705,8 @@ final class VanillaBlocks
     public const string HORN_CORAL_FAN = 'minecraft:horn_coral_fan';
     public const string HORN_CORAL_WALL_FAN = 'minecraft:horn_coral_wall_fan';
     public const string ICE = 'minecraft:ice';
+    public const string ICE_CRYSTAL = 'minecraft:ice_crystal';
+    public const string ICICLE = 'minecraft:icicle';
     public const string INFESTED_CHISELED_STONE_BRICKS = 'minecraft:infested_chiseled_stone_bricks';
     public const string INFESTED_COBBLESTONE = 'minecraft:infested_cobblestone';
     public const string INFESTED_CRACKED_STONE_BRICKS = 'minecraft:infested_cracked_stone_bricks';

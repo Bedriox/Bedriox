@@ -1,5 +1,6 @@
 # Changelog
 
+- Move the current Bedrock authority to Minecraft 1.26.66 on protocol 2225 and qualify Minecraft 1.26.65 within the same wire family.
 - Avoid starting plugin worker processes when plugins are disabled or no plugins may be admitted.
 - Harden client input handling with bounded form responses, packet-aware limits, quiet disabled diagnostics, and repeat-safe death processing.
 - Keep the pause-menu player roster server-wide and revisioned, preserve it across world transfers, reconcile skin changes globally, and remove departed identities exactly once.
