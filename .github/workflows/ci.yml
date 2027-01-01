@@ -23,7 +23,7 @@ jobs:
         with:
           path: Bedriox
           persist-credentials: false
-      - uses: shivammathur/setup-php@b604ade2a87db23f8871b7182e69ec5e75effb45 # v2
+      - uses: shivammathur/setup-php@139ba38ce618c2fcadb5d47ff23e501cff98ed19 # v2
         with:
           php-version: '8.4'
           coverage: none
